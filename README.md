@@ -1,67 +1,109 @@
 
 # Olá! Sou Anderson Garcia Soares 👋
 
-**QA Engineer | QA Automation | Playwright, Cypress, Selenium, APIs, Web e Mobile**
+**QA Sênior | Senior QA Automation Engineer | Quality Engineer**
 
-Atuo na construção de estratégias de qualidade, automação de testes e validação de sistemas, contribuindo para entregas mais confiáveis e sustentáveis.
+**Playwright • Cypress • Selenium • Robot Framework • Java • Python • JavaScript • APIs • SQL • CI/CD**
+
+Atuo na construção de estratégias de qualidade, automação de testes e validação de sistemas, combinando conhecimento técnico, visão de negócio e qualidade preventiva para contribuir com entregas confiáveis e sustentáveis.
 
 🔗 [Conheça meu portfólio e meus estudos de caso](https://andersongarciasoares-ek3.github.io/)
 
-## Sobre mim
+---
 
-Atuo em Qualidade de Software desde 2017, com experiência em projetos nacionais e internacionais, envolvendo automação de testes, validação de APIs, aplicações Web e Mobile e integração entre sistemas.
+## 👨‍💻 Sobre mim
 
-Minha trajetória começou com testes manuais no segmento financeiro e evoluiu para o desenvolvimento e manutenção de automações com Java, Selenium, Cypress, Playwright, Python e Robot Framework.
+Possuo trajetória profissional iniciada em 2015, com experiência em Quality Assurance, Quality Engineering, automação de testes Web, APIs REST, Mobile e integrações, atuando em projetos nacionais e internacionais nos segmentos financeiro, seguros, tecnologia, varejo e serviços digitais.
 
-Participei de projetos para empresas como iFood e HP, além de iniciativas internacionais na Avanade, envolvendo modernização de sistemas legados, validação de regras de negócio e colaboração com equipes multidisciplinares.
+Minha trajetória evoluiu dos testes manuais para o desenvolvimento e manutenção de frameworks de automação, utilizando Java, Python, JavaScript, Selenium WebDriver, Cypress, Playwright e Robot Framework.
 
-Tenho experiência com planejamento e execução de testes funcionais, exploratórios, regressivos, de integração e ponta a ponta, além de análise de requisitos, critérios de aceite, validação de dados e acompanhamento de defeitos.
+Participei de projetos para empresas como HP e iFood, além de iniciativas internacionais na Avanade, envolvendo modernização de sistemas legados COBOL, automação E2E, validação de regras de negócio e colaboração com equipes multidisciplinares.
 
-## Tecnologias e práticas
+---
+
+## 🛠️ Tecnologias e práticas
 
 | Área | Experiência |
 |---|---|
+| Linguagens | Java, Python e JavaScript |
 | Automação Web | Playwright, Cypress, Selenium WebDriver e Robot Framework |
-| Linguagens | Java, Python, JavaScript e SQL |
-| Automação de APIs | Robot Framework e validações de serviços REST |
-| Validação de APIs | Postman, Swagger e JSON |
-| Dados | SQL, SQL Server e DBeaver |
-| Testes Web e Mobile | Testes funcionais, exploratórios, regressivos, integração e E2E |
-| Ecossistema Apple | Testes em iOS, macOS e integração entre software e hardware |
-| BDD e frameworks | BDD/Gherkin, Cucumber e JUnit |
+| Automação de APIs | Robot Framework e validação automatizada de serviços REST |
+| Testes de APIs | Postman, Swagger, REST APIs e JSON |
+| Banco de dados | SQL, SQL Server e DBeaver |
+| Tipos de testes | Funcionais, exploratórios, regressivos, integração, E2E, Web, Mobile e APIs |
+| Ecossistema Apple | iOS, macOS e integração entre software e hardware |
+| Frameworks e práticas | Cucumber, JUnit, BDD/Gherkin e ATDD |
 | Gestão de testes | Azure DevOps, Azure Test Plans e TestRail |
-| Versionamento | Git e GitHub |
+| CI/CD e versionamento | CI/CD, Git e GitHub |
+| Inteligência Artificial | IA aplicada a testes, documentação e geração de cenários |
 | Metodologias ágeis | Scrum e Kanban |
+| Práticas colaborativas | Code Review e Pair Programming |
+| Investigação de falhas | Análise de logs, validação de dados e investigação de inconsistências |
 
-## Minha atuação em qualidade
+---
 
-- Desenvolvimento e manutenção de testes automatizados com Playwright, Cypress, Selenium e Robot Framework.
-- Planejamento e execução de testes funcionais, exploratórios, regressivos, de integração e ponta a ponta.
-- Validação de APIs REST, respostas JSON e regras de negócio.
-- Consultas SQL para preparação de massas de dados, validação de informações e investigação de inconsistências.
-- Testes em aplicações Web, Mobile e integrações entre software e hardware.
-- Construção de cenários utilizando BDD/Gherkin e componentes reutilizáveis.
-- Análise de requisitos, critérios de aceite e documentação de evidências.
-- Registro, acompanhamento e priorização de defeitos.
-- Colaboração com equipes nacionais e internacionais de Desenvolvimento, Produto e Qualidade.
+## 🎯 Diferenciais profissionais
 
-## Estudos de caso
+- Estruturação e manutenção de frameworks de automação com hooks, configuração de navegadores e componentes reutilizáveis.
+- Modernização de sistemas legados COBOL e automação E2E de fluxos de cadastro, cálculo de seguros e pagamentos.
+- Validação integrada de interfaces Web, APIs REST e banco de dados.
+- Definição de estratégias de automação e estabilização de suítes de regressão.
+- Testes de aplicações, dispositivos e periféricos nos ecossistemas iOS e macOS.
+- Aplicação de Inteligência Artificial na geração de documentação e cenários de testes manuais e automatizados.
+- Atuação com pipelines CI/CD, Code Review e Pair Programming.
+- Planejamento de testes, análise de requisitos, critérios de aceite e investigação de falhas.
+- Compartilhamento de conhecimentos técnicos e apoio ao desenvolvimento de profissionais de QA.
+- Colaboração com equipes internacionais e participação em reuniões técnicas em inglês.
+
+---
+
+## 💼 Experiência profissional e projetos
+
+| Empresa | Projeto / Contexto |
+|---|---|
+| Avanade | Seguros, modernização de sistemas legados COBOL e automação E2E |
+| Wipro | Projeto Global HP — Software, Hardware, Web e Mobile |
+| Evolve Tec | Automação de testes, produtos, cadastros, promoções e medicamentos |
+| Robert Half | iFood — Estratégia e estruturação de automação de testes |
+| Grupo Cyber Solutions | Automação e qualidade de software |
+| E-Deploy | Segmento financeiro e qualidade de software |
+
+---
+
+## 📂 Estudos de caso
 
 No meu portfólio, apresento experiências profissionais relacionadas a:
 
 - **Modernização de sistemas legados:** automação com Playwright, Python e Robot Framework em projetos internacionais.
-- **Qualidade no ecossistema Apple:** testes em iOS, macOS e integração entre software e periféricos no projeto global HP.
+- **Qualidade no ecossistema Apple:** testes em iOS, macOS e integração entre software e hardware no projeto global HP.
 - **Estruturação de automação:** participação na adoção do Cypress e evolução da estabilidade dos testes no projeto iFood.
-- **Automação e regras de negócio:** testes com Cypress, Robot Framework, Postman e SQL em sistemas de produtos e promoções.
-- **Evolução de práticas de QA:** estruturação de cenários, preparação de massas de dados e acompanhamento de defeitos.
+- **Automação e regras de negócio:** testes com Cypress, Robot Framework, Postman e SQL.
+- **Engenharia de qualidade:** estruturação de cenários, frameworks reutilizáveis, validação de dados e melhoria contínua.
+- **Inteligência Artificial aplicada a QA:** geração de documentação e cenários de testes manuais e automatizados.
 
-📁 [Acessar os estudos de caso](https://andersongarciasoares-ek3.github.io/#projetos)
+🔗 [Acessar os estudos de caso](https://andersongarciasoares-ek3.github.io/#projetos)
 
+---
 
-## Contato
+## 🌎 Idiomas
 
-Estou aberto a oportunidades como **QA Engineer e QA Automation**, com preferência por trabalho remoto.
+- **Português:** Nativo
+- **Inglês:** Intermediário
+- **Espanhol:** Básico
 
-- 🌐 [Portfólio](https://andersongarciasoares-ek3.github.io/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/anderson-garcia-soares-4b0b9132/)
+---
+
+## 🚀 Oportunidades profissionais
+
+**QA Sênior | Senior QA Engineer | QA Automation Engineer | Test Automation Engineer | QA Backend/API | SDET | Quality Engineer**
+
+Disponível para oportunidades remotas no Brasil e exterior, além de híbridas na região de Barueri/SP.
+
+---
+
+## 📫 Contato
+
+- 🌐 [Portfólio profissional](https://andersongarciasoares-ek3.github.io/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/anderson-garcia-soares/)
 - 📧 [E-mail](mailto:andersongarciasoares.tech@gmail.com)
+- 📍 Barueri, São Paulo — Brasil
